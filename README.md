@@ -1,16 +1,17 @@
-<h1> Help desk Ticket <h1/>
+<h1> 🎟️Ticket Interrupt (Administering Users in Linux) <h1/>
   
 <h1>Description</h1>
-<b>This is a Visual Demonstration of a Ticket one can recieve working at a help desk position.</b> <break>
+<img width="1186" height="532" alt="Ticket image" src="https://github.com/user-attachments/assets/1e87eb49-de68-4da1-b03e-d270e5797ce9" />
+
+https://github.com/user-attachments/assets/2f7a230c-9f1c-43c2-b7eb-c301621345e6
+
+https://github.com/user-attachments/assets/fb110efc-8b7e-4ddd-8eb8-c8d997d064b6
+
+
+
   
-<B>Watch as I solve this Ticket.</B>
 
-<img width="1186" height="532" alt="Ticket image" src="https://github.com/user-attachments/assets/832f889d-4213-4722-9446-5b9efae9999c" />
-<t> Ticketing challenge from TCM Security.
 
-https://github.com/user-attachments/assets/8e31cb17-c4ba-43a2-9894-1cff5082fd6a
-
-https://github.com/user-attachments/assets/6d07fa33-5280-4ec8-b433-2f33c56cb91c
 
 
 
